@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: silenttalk
+    runtime: docker
+    dockerfilePath: ./Dockerfile
